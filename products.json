@@ -1,0 +1,32 @@
+[
+  {
+    "code": "CR4356234",
+    "name": "Widget A",
+    "cost": 100,
+    "details": "Small widget"
+  },
+  {
+    "code": "CR4356235",
+    "name": "Widget B",
+    "cost": 150,
+    "details": "Medium widget"
+  },
+  {
+    "code": "CR4356236",
+    "name": "Widget C",
+    "cost": 200,
+    "details": "Large widget"
+  },
+  {
+    "code": "CR4356237",
+    "name": "Widget D",
+    "cost": 250,
+    "details": "Extra large widget"
+  },
+  {
+    "code": "CR4356238",
+    "name": "Widget E",
+    "cost": 300,
+    "details": "Mega widget"
+  }
+]
